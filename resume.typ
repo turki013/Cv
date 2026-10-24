@@ -77,8 +77,53 @@ _General Department of Information Technology_ #h(1fr) Riyadh, Saudi Arabia
 #link("https://github.com/turki013/E-Commerce-Sales-Insights")[*E-Commerce Sales Insights*] #h(1fr) 2026 \
 - E-commerce sales data analysis project focused on transactional data exploration, feature engineering, and actionable business insights.
 
-#link("https://github.com/turki013/Real-vs-AI-Generated")[*Real vs AI Generated*] #h(1fr) 05/2025 -- 05/2025 \
+#link("https://github.com/turki013/Real-vs-AI-Generated")[*Real vs AI Generated*] #h(1fr) 05/2025 -- Present \
 - Python application that visualizes celebrity tweet data, comparing real tweets to AI-generated ones using Pandas and Matplotlib.
 
-#link("https://github.com/turki013/Google-stock-by-year")[*Google Stock Analysis by Year*] #h(1fr) 05/2025 -- 05/2025 \
-- Expl
+#link("https://github.com/turki013/Google-stock-by-year")[*Google Stock Analysis by Year*] #h(1fr) 05/2025 -- Present \
+- Explores daily stock prices of Google (2004--Present) to visualize volume evolution year-by-year using Pandas and Matplotlib.
+
+#link("https://github.com/turki013/Electric-car-sales")[*Electric Car Sales Insights*] #h(1fr) 05/2025 -- Present \
+- Command-line Python application designed to visualize EV data through bar charts, stacked bar charts, and scatter plots.
+
+#link("https://github.com/fxrg/GPA-SEU")[*GPA Calculator*] #h(1fr) 2025 -- 2026 \
+- Web platform for calculating semester and cumulative GPA tailored to university grading systems.
+
+#link("https://github.com/fxrg/subject-search-")[*Subject Search Platform*] #h(1fr) 06/2025 -- 2026 \
+- Interactive academic platform for university students to discover majors, explore courses, and share knowledge.
+
+*Portfolio Website* #h(1fr) 03/2025 -- Present \
+- Personal portfolio showcasing projects, resume, and contact details built with responsive HTML and CSS.
+
+#v(0.8em)
+
+// Certificates Section
+#text(weight: "bold", size: 11pt)[CERTIFICATES]
+#v(-0.4em)
+#line(length: 100%, stroke: 0.5pt + gray)
+- Data Analysis
+- Saudi GenAI Hero - Mandatory
+- AI: Impact, Considerations, and Ethical Issues (HICA AI)
+- Udacity AI Specialist
+- Generative AI for Everyone
+- AI: Prompt Engineering
+- Python Development
+- AWS Machine Learning
+
+#v(0.8em)
+
+// Organizations Section
+#text(weight: "bold", size: 11pt)[ORGANISATIONS]
+#v(-0.4em)
+#line(length: 100%, stroke: 0.5pt + gray)
+- *ALAI Club* --- Member #h(1fr) 2024 -- Present
+  Active member of a student-led initiative aiming to advance Artificial Intelligence, foster innovation, and support digital transformation in Saudi Arabia (Vision 2030).
+
+#v(0.8em)
+
+// Languages Section
+#text(weight: "bold", size: 11pt)[LANGUAGES]
+#v(-0.4em)
+#line(length: 100%, stroke: 0.5pt + gray)
+- *Arabic:* Native
+- *English:* Professional working proficiency
