@@ -7,7 +7,7 @@
   #v(0.3em)
   #text(size: 9pt)[
     Riyadh, Saudi Arabia | 0550494319 | #link("mailto:turki.n.almutairi@outlook.com")[turki.n.almutairi\@outlook.com] \
-    #link("https://github.com/turki013")[GitHub] | #link("https://linkedin.com")[LinkedIn] | #link("https://turki013.github.io/Portfolio-web/")[Portfolio]
+    #link("https://github.com/turki013")[GitHub] | #link("https://www.linkedin.com/in/turki-al-mutairi-1486b3244")[LinkedIn] | #link("https://turki013.github.io/Portfolio-web/")[Portfolio]
   ]
 ]
 
@@ -17,7 +17,7 @@
 #text(weight: "bold", size: 11pt)[PROFILE]
 #v(-0.4em)
 #line(length: 100%, stroke: 0.5pt + gray)
-Data Science student at Prince Mosaed Bin Abdulrahman University with strong programming skills in Python. Passionate about machine learning, software quality, and data engineering with hands-on experience building end-to-end ML pipelines, contributing to open-source neural frameworks, deploying local LLMs, and creating interactive Power BI dashboards. Demonstrated ability to translate raw data and complex contracts into reliable, production-grade solutions.
+Senior Data Science (AI track) undergraduate at Prince Mosaed Bin Abdulrahman University. I build end-to-end, leak-free ML systems --- from data auditing and honest evaluation to FastAPI serving and CI --- and contribute to open-source ML tooling. Experience includes a 280-hour cooperative training internship in IT and data science, Arabic NLP with PyTorch/Hugging Face, local LLM deployment with Ollama, and Power BI dashboards.
 
 #v(0.8em)
 
@@ -25,7 +25,7 @@ Data Science student at Prince Mosaed Bin Abdulrahman University with strong pro
 #text(weight: "bold", size: 11pt)[EDUCATION]
 #v(-0.4em)
 #line(length: 100%, stroke: 0.5pt + gray)
-*Bachelor in Data Science* | Prince Mosaed Bin Abdulrahman University #h(1fr) 2023 -- 2027 \
+*Bachelor in Data Science (AI Track)* | Prince Mosaed Bin Abdulrahman University #h(1fr) 2023 -- 2027 \
 Riyadh, Saudi Arabia
 
 #v(0.8em)
@@ -34,6 +34,10 @@ Riyadh, Saudi Arabia
 #text(weight: "bold", size: 11pt)[OPEN SOURCE CONTRIBUTIONS]
 #v(-0.4em)
 #line(length: 100%, stroke: 0.5pt + gray)
+#link("https://github.com/turki013/seniords")[*SeniorDS*] --- Creator & Maintainer (AI Agent Skill for Data Science) #h(1fr) 2026 \
+- Built and published an open-source agent skill (`npx skills add turki013/seniords`) that turns a coding agent into a senior data scientist owning tabular ML projects end to end: leakage/overfitting prevention, baselines first, and verified numbers. Rebrand merged via PR \#4 with all 8 CI jobs passing.
+- Demonstrated the approach on a churn fixture where a leaky single feature scored AUC 0.982 versus an honest grouped-split AUC of 0.648 --- quantifying how leakage inflates reported performance.
+
 #link("https://github.com/sidhulyalkar/neurOS-v1")[*neurOS*] --- Core Contributor (Neural AI & BCI Qualification Framework) #h(1fr) 10/2026 \
 - *External Adapter Architecture (PR \#196):* Engineered an out-of-tree adapter connecting standard `scikit-learn` pipelines into the core NSQ scientific referee contract without modifying kernel internals, managing provenance hashing and state tracking.
 - *Negative Testing & Contract Falsification (PR \#198):* Built an automated test suite verifying referee failure preservation across faulty decoders (`NaN` outputs, dimensional mismatches, and fit exceptions), ensuring untouched evaluation partitions.
@@ -60,9 +64,9 @@ _General Department of Information Technology_ #h(1fr) Riyadh, Saudi Arabia
 #text(weight: "bold", size: 11pt)[SKILLS]
 #v(-0.4em)
 #line(length: 100%, stroke: 0.5pt + gray)
-- *Core:* Data Science, Machine Learning (ML), Deep Learning (DL), Natural Language Processing (NLP), Negative Testing
-- *Languages & Libraries:* Python, scikit-learn, Pandas, NumPy, PyTorch, Hugging Face Transformers, Matplotlib, Pytest
-- *Tools & Platforms:* GitHub Actions (CI/CD), Power BI, Git & GitHub, Ollama, VS Code, Linux/WSL, Windows PowerShell
+- *Core:* Machine Learning, Leak-Free Evaluation, Feature Engineering, NLP, Negative Testing, Data Auditing
+- *Languages & Libraries:* Python, SQL, scikit-learn, XGBoost, LightGBM, Pandas, NumPy, PyTorch, Hugging Face, FastAPI, Streamlit, Pytest
+- *Tools & Platforms:* GitHub Actions (CI/CD), Docker, Power BI, Firebase, Ollama, Typst, Git & GitHub, VS Code, Linux/WSL
 
 #v(0.8em)
 
@@ -71,29 +75,27 @@ _General Department of Information Technology_ #h(1fr) Riyadh, Saudi Arabia
 #v(-0.4em)
 #line(length: 100%, stroke: 0.5pt + gray)
 
-#link("https://github.com/turki013/House_Price_Predict")[*House Price Predict*] #h(1fr) 06/2026 -- 08/2026 \
-- An interactive machine learning model that accurately predicts residential real estate prices based on structural specifications, with hyperparameter tuning to achieve optimal performance.
+*Saudi Tech Career & Skill-Gap Platform* --- Senior Graduation Project (6-member team) #h(1fr) Spring 2027 \
+- Building a platform that maps Saudi tech job demand to skill gaps: automated daily GitHub Actions scraper (1,922+ job postings collected), ML models, and a FastAPI/HTML/CSS/JS interface with Streamlit fallback.
 
-#link("https://github.com/turki013/E-Commerce-Sales-Insights")[*E-Commerce Sales Insights*] #h(1fr) 2026 \
-- E-commerce sales data analysis project focused on transactional data exploration, feature engineering, and actionable business insights.
+#link("https://github.com/turki013/House_Price_Predict")[*House Price Predict*] --- Riyadh Villa Price Estimator #h(1fr) 2026 \
+- Built a leak-free ML estimator for Riyadh villa prices: removed 2,500 duplicate listings before splitting and used group-based splits (zero train/test group overlap) after finding earlier scores were inflated by duplicate leakage.
+- Champion model is a relative-ratio Gradient Boosting model anchored to the Aqar price index by district and size bucket, selected by grouped cross-validation over 6 candidates: *MAPE 11.74%* and *R\u{00B2} (log price) 0.854* on a held-out test set of 1,448 listings.
+- Added calibrated 90% conformal prediction intervals (90.1% empirical coverage), 2026 price-level conversion via the Aqar index, a FastAPI serving layer, and 44 automated tests covering leakage, feature parity, and the API.
 
-#link("https://github.com/turki013/Real-vs-AI-Generated")[*Real vs AI Generated*] #h(1fr) 05/2025 -- Present \
-- Python application that visualizes celebrity tweet data, comparing real tweets to AI-generated ones using Pandas and Matplotlib.
+#link("https://github.com/IT-Sultan/Cyber-Defense-Digital-Twin")[*Cyber Defense Digital Twin*] --- Collaborative SOC Platform (ML Lead) #h(1fr) 2026 \
+- Co-built with a cybersecurity partner an AI-assisted SOC prototype that turns raw Linux `auditd` telemetry into correlated, MITRE ATT&CK-mapped, risk-scored alerts with a Streamlit dashboard; I owned the machine-learning workstream.
+- Engineered leakage-safe behavioral features (command entropy, sensitive-path and attack-tool flags) and a Random Forest classifier evaluated with a class-wise temporal split: *F1 0.97*, *ROC-AUC 0.986*, attack recall 1.00 on the held-out set.
 
-#link("https://github.com/turki013/Google-stock-by-year")[*Google Stock Analysis by Year*] #h(1fr) 05/2025 -- Present \
-- Explores daily stock prices of Google (2004--Present) to visualize volume evolution year-by-year using Pandas and Matplotlib.
+#link("https://github.com/fxrg/subject-search-")[*Subject Search Platform*] #h(1fr) 2025 -- 2026 \
+- Study-plan platform for university students with interactive prerequisite trees, Firebase authentication, and contribution leaderboards, deployed on GitHub Pages.
 
-#link("https://github.com/turki013/Electric-car-sales")[*Electric Car Sales Insights*] #h(1fr) 05/2025 -- Present \
-- Command-line Python application designed to visualize EV data through bar charts, stacked bar charts, and scatter plots.
+#link("https://github.com/fxrg/LearnPlay")[*LearnPlay — Gamified Study PWA*] #h(1fr) 2026 \
+- Bilingual (Arabic/English, RTL/LTR) offline-first PWA in React 18, TypeScript, Vite, Tailwind, and Zustand that parses PDF/PPTX lectures entirely in-browser (PDF.js/JSZip) and deterministically generates six question types — flashcards, MCQ, fill-in-the-blank, true/false, matching, ordering — with Leitner spaced review, streaks, and exam mode.
+- Privacy-first data design: slides and generated content stay in local IndexedDB and are never uploaded; optional Firebase Auth/Firestore syncs only progress and review state. Covered by a Vitest suite.
 
-#link("https://github.com/fxrg/GPA-SEU")[*GPA Calculator*] #h(1fr) 2025 -- 2026 \
-- Web platform for calculating semester and cumulative GPA tailored to university grading systems.
-
-#link("https://github.com/fxrg/subject-search-")[*Subject Search Platform*] #h(1fr) 06/2025 -- 2026 \
-- Interactive academic platform for university students to discover majors, explore courses, and share knowledge.
-
-*Portfolio Website* #h(1fr) 03/2025 -- Present \
-- Personal portfolio showcasing projects, resume, and contact details built with responsive HTML and CSS.
+*NostrX* #h(1fr) 2026 \
+- Zero-backend static Nostr client (HTML5/CSS3/vanilla JS ES modules) with tunable feed ranking and anti-spam filtering.
 
 #v(0.8em)
 
