@@ -94,8 +94,8 @@ _General Department of Information Technology_ #h(1fr) Riyadh, Saudi Arabia
 - Bilingual (Arabic/English, RTL/LTR) offline-first PWA in React 18, TypeScript, Vite, Tailwind, and Zustand that parses PDF/PPTX lectures entirely in-browser (PDF.js/JSZip) and deterministically generates six question types — flashcards, MCQ, fill-in-the-blank, true/false, matching, ordering — with Leitner spaced review, streaks, and exam mode.
 - Privacy-first data design: slides and generated content stay in local IndexedDB and are never uploaded; optional Firebase Auth/Firestore syncs only progress and review state. Covered by a Vitest suite.
 
-*NostrX* #h(1fr) 2026 \
-- Zero-backend static Nostr client (HTML5/CSS3/vanilla JS ES modules) with tunable feed ranking and anti-spam filtering.
+#link("https://github.com/fxrg/nosterX")[*NostrX*] #h(1fr) 2026 \
+- Zero-backend, installable PWA client for the Nostr protocol in vanilla JavaScript ES modules (no framework or build step), split into protocol, ranking, automation, and UI modules, with a user-tunable feed-ranking algorithm, anti-spam filtering, and a service worker for offline use.
 
 #v(0.8em)
 
