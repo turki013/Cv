@@ -90,8 +90,9 @@ _General Department of Information Technology_ #h(1fr) Riyadh, Saudi Arabia
 #link("https://github.com/fxrg/subject-search-")[*Subject Search Platform*] #h(1fr) 2025 -- 2026 \
 - Study-plan platform for university students with interactive prerequisite trees, Firebase authentication, and contribution leaderboards, deployed on GitHub Pages.
 
-*Gamified Study PWA* #h(1fr) 2026 \
-- React/Tailwind/Firebase progressive web app that turns lecture slides into lessons, quizzes, streaks, and timed exam challenges.
+#link("https://github.com/fxrg/LearnPlay")[*LearnPlay — Gamified Study PWA*] #h(1fr) 2026 \
+- Bilingual (Arabic/English, RTL/LTR) offline-first PWA in React 18, TypeScript, Vite, Tailwind, and Zustand that parses PDF/PPTX lectures entirely in-browser (PDF.js/JSZip) and deterministically generates six question types — flashcards, MCQ, fill-in-the-blank, true/false, matching, ordering — with Leitner spaced review, streaks, and exam mode.
+- Privacy-first data design: slides and generated content stay in local IndexedDB and are never uploaded; optional Firebase Auth/Firestore syncs only progress and review state. Covered by a Vitest suite.
 
 *NostrX* #h(1fr) 2026 \
 - Zero-backend static Nostr client (HTML5/CSS3/vanilla JS ES modules) with tunable feed ranking and anti-spam filtering.
