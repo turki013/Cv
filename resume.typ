@@ -17,7 +17,7 @@
 #text(weight: "bold", size: 11pt)[PROFILE]
 #v(-0.4em)
 #line(length: 100%, stroke: 0.5pt + gray)
-Senior Data Science (AI track) undergraduate at Prince Mosaed Bin Abdulrahman University and KAUST Academy AI Specialization participant (2026--2027). I build end-to-end, leak-free ML systems --- from data auditing and honest evaluation to FastAPI serving and CI --- and contribute to open-source ML tooling. Experience includes a 280-hour cooperative training internship in IT and data science, Arabic NLP with PyTorch/Hugging Face, local LLM deployment with Ollama, and Power BI dashboards.
+Senior Data Science (AI track) undergraduate at Prince Mosaed Bin Abdulrahman University. I build end-to-end, leak-free ML systems --- from data auditing and honest evaluation to FastAPI serving and CI --- and contribute to open-source ML tooling. Experience includes a 280-hour cooperative training internship in IT and data science, Arabic NLP with PyTorch/Hugging Face, local LLM deployment with Ollama, and Power BI dashboards.
 
 #v(0.8em)
 
@@ -26,8 +26,7 @@ Senior Data Science (AI track) undergraduate at Prince Mosaed Bin Abdulrahman Un
 #v(-0.4em)
 #line(length: 100%, stroke: 0.5pt + gray)
 *Bachelor in Data Science (AI Track)* | Prince Mosaed Bin Abdulrahman University #h(1fr) 2023 -- 2027 \
-Riyadh, Saudi Arabia \
-*KAUST Academy* --- AI Specialization #h(1fr) 2026 -- 2027
+Riyadh, Saudi Arabia
 
 #v(0.8em)
 
@@ -111,7 +110,6 @@ _General Department of Information Technology_ #h(1fr) Riyadh, Saudi Arabia
 - AI: Prompt Engineering
 - Python Development
 - AWS Machine Learning
-- Preparing for the SDAIA Data Scientist badge exam (April 2027)
 
 #v(0.8em)
 
