@@ -1,4 +1,4 @@
-#set page(paper: "a4", margin: (x: 1.5cm, y: 1.5cm))
+#set page(paper: "a4", margin: (x: 1.5cm, y: 1.2cm))
 #set text(font: "Liberation Sans", size: 9.5pt)
 
 // Header Section
@@ -37,6 +37,7 @@ Riyadh, Saudi Arabia
 #link("https://github.com/turki013/seniords")[*SeniorDS*] --- Creator & Maintainer (AI Agent Skill for Data Science) #h(1fr) 2026 \
 - Built and published an open-source agent skill (`npx skills add turki013/seniords`) that turns a coding agent into a senior data scientist owning tabular ML projects end to end: leakage/overfitting prevention, baselines first, and verified numbers. Rebrand merged via PR \#4 with all 8 CI jobs passing.
 - Demonstrated the approach on a churn fixture where a leaky single feature scored AUC 0.982 versus an honest grouped-split AUC of 0.648 --- quantifying how leakage inflates reported performance.
+- *External contribution:* Reviewed and merged #link("https://github.com/turki013/seniords/pull/6")[PR \#6] by Tejaa11 --- the project's first outside contribution, a feature-availability audit (available/late/unknown vs. prediction cutoffs) --- and shipped it in release v1.1.0 (241 tests, CI green on Ubuntu/Windows).
 
 #link("https://github.com/sidhulyalkar/neurOS-v1")[*neurOS*] --- Core Contributor (Neural AI & BCI Qualification Framework) #h(1fr) 10/2026 \
 - *External Adapter Architecture (PR \#196):* Engineered an out-of-tree adapter connecting standard `scikit-learn` pipelines into the core NSQ scientific referee contract without modifying kernel internals, managing provenance hashing and state tracking.
