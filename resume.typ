@@ -79,6 +79,10 @@ _General Department of Information Technology_ #h(1fr) Riyadh, Saudi Arabia
 *Saudi Tech Career & Skill-Gap Platform* --- Senior Graduation Project (6-member team) #h(1fr) Spring 2027 \
 - Building a platform that maps Saudi tech job demand to skill gaps: automated daily GitHub Actions scraper (1,922+ job postings collected), ML models, and a FastAPI/HTML/CSS/JS interface with Streamlit fallback.
 
+#link("https://github.com/turki013/Saudi-gov-RAG")[*Saudi Gov RAG*] --- Local Arabic Complaint Router #h(1fr) 2026 \
+- Fully local Arabic RAG routing citizen complaints to three Saudi entities (HRSD, Ministry of Commerce, CST) with cited sources: Qwen2.5 3B (Ollama), BGE-M3, ChromaDB + BM25 (RRF), Streamlit, sha256-synced ingestion.
+- Iterated Top-1 routing 50% to 86.7% on a 30-case dialectal dev set; reported 63.3% on a frozen, harder 30-case held-out set, documenting the 3B router's generalization limits.
+
 #link("https://github.com/turki013/House_Price_Predict")[*House Price Predict*] --- Riyadh Villa Price Estimator #h(1fr) 2026 \
 - Built a leak-free ML estimator for Riyadh villa prices: removed 2,500 duplicate listings before splitting and used group-based splits (zero train/test group overlap) after finding earlier scores were inflated by duplicate leakage.
 - Champion model is a relative-ratio Gradient Boosting model anchored to the Aqar price index by district and size bucket, selected by grouped cross-validation over 6 candidates: *MAPE 11.74%* and *R\u{00B2} (log price) 0.854* on a held-out test set of 1,448 listings.
@@ -104,14 +108,12 @@ _General Department of Information Technology_ #h(1fr) Riyadh, Saudi Arabia
 #text(weight: "bold", size: 11pt)[CERTIFICATES]
 #v(-0.4em)
 #line(length: 100%, stroke: 0.5pt + gray)
-- Data Analysis
-- Saudi GenAI Hero - Mandatory
-- AI: Impact, Considerations, and Ethical Issues (HICA AI)
-- Udacity AI Specialist
-- Generative AI for Everyone
-- AI: Prompt Engineering
-- Python Development
-- AWS Machine Learning
+#grid(columns: (1fr, 1fr), row-gutter: 0.35em,
+  [- Data Analysis], [- Generative AI for Everyone],
+  [- Saudi GenAI Hero - Mandatory], [- AI: Prompt Engineering],
+  [- AI: Impact, Considerations, and Ethical Issues (HICA AI)], [- Python Development],
+  [- Udacity AI Specialist], [- AWS Machine Learning],
+)
 
 #v(0.8em)
 
