@@ -1,6 +1,6 @@
 #set page(paper: "a4", margin: (x: 1.5cm, y: 1.2cm))
 #set text(font: "Liberation Sans", size: 9.5pt)
-#show link: it => underline(it)
+#show link: it => underline(offset: 2.5pt, evade: false, stroke: 0.5pt, it)
 
 // Header Section
 #align(center)[
