@@ -1,5 +1,6 @@
 #set page(paper: "a4", margin: (x: 1.5cm, y: 1.2cm))
 #set text(font: "Liberation Sans", size: 9.5pt)
+#show link: it => underline(it)
 
 // Header Section
 #align(center)[
@@ -35,13 +36,13 @@ Riyadh, Saudi Arabia
 #v(-0.4em)
 #line(length: 100%, stroke: 0.5pt + gray)
 #link("https://github.com/turki013/seniords")[*SeniorDS*] --- Creator & Maintainer (AI Agent Skill for Data Science) #h(1fr) 2026 \
-- Built and published an open-source agent skill (`npx skills add turki013/seniords`) that turns a coding agent into a senior data scientist owning tabular ML projects end to end: leakage/overfitting prevention, baselines first, and verified numbers. Rebrand merged via PR \#4 with all 8 CI jobs passing.
+- Built and published an open-source agent skill (`npx skills add turki013/seniords`) that turns a coding agent into a senior data scientist owning tabular ML projects end to end: leakage/overfitting prevention, baselines first, and verified numbers. Rebrand merged via PR\#4 with all 8 CI jobs passing.
 - Demonstrated the approach on a churn fixture where a leaky single feature scored AUC 0.982 versus an honest grouped-split AUC of 0.648 --- quantifying how leakage inflates reported performance.
-- *External contributions:* Reviewed and merged three external PRs from two contributors: #link("https://github.com/turki013/seniords/pull/6")[PR \#6] by Tejaa11 (feature-availability audit, shipped in v1.1.0), and #link("https://github.com/turki013/seniords/pull/11")[PR \#11] and #link("https://github.com/turki013/seniords/pull/13")[PR \#13] by Sumit-tech01 (guards for undefined WAPE and infinite bootstrap values; matched-observation split-leakage comparison) --- all merged with CI green on Ubuntu/Windows.
+- *External contributions:* Reviewed and merged three external PRs from two contributors: #link("https://github.com/turki013/seniords/pull/6")[PR\#6] by Tejaa11 (feature-availability audit, shipped in v1.1.0), and #link("https://github.com/turki013/seniords/pull/11")[PR\#11] and #link("https://github.com/turki013/seniords/pull/13")[PR\#13] by Sumit-tech01 (guards for undefined WAPE and infinite bootstrap values; matched-observation split-leakage comparison) --- all merged with CI green on Ubuntu/Windows.
 
 #link("https://github.com/sidhulyalkar/neurOS-v1")[*neurOS*] --- Core Contributor (Neural AI & BCI Qualification Framework) #h(1fr) 10/2026 \
-- *External Adapter Architecture (PR \#196):* Engineered an out-of-tree adapter connecting standard `scikit-learn` pipelines into the core NSQ scientific referee contract without modifying kernel internals, managing provenance hashing and state tracking.
-- *Negative Testing & Contract Falsification (PR \#198):* Built an automated test suite verifying referee failure preservation across faulty decoders (`NaN` outputs, dimensional mismatches, and fit exceptions), ensuring untouched evaluation partitions.
+- *External Adapter Architecture (#link("https://github.com/sidhulyalkar/neurOS-v1/pull/196")[PR\#196]):* Engineered an out-of-tree adapter connecting standard `scikit-learn` pipelines into the core NSQ scientific referee contract without modifying kernel internals, managing provenance hashing and state tracking.
+- *Negative Testing & Contract Falsification (#link("https://github.com/sidhulyalkar/neurOS-v1/pull/198")[PR\#198]):* Built an automated test suite verifying referee failure preservation across faulty decoders (`NaN` outputs, dimensional mismatches, and fit exceptions), ensuring untouched evaluation partitions.
 - *Cross-Run Invariants & Determinism:* Automated verification of cross-run hash determinism across spec, protocol, authority, and learned-state identities while isolating execution timing variance.
 - *CI/CD & Cross-Platform Compliance:* Extended GitHub Actions workflows to validate dual-platform matrix testing on Ubuntu and Windows 11 with 11 passing automated test suites.
 
