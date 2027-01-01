@@ -1,71 +1,75 @@
 <div align="center">
 
-# 📄 CV
+<img src="assets/banner.svg" alt="CV: written in Typst, compiled on every push" width="100%">
 
-**My resume, written in Typst — auto-compiled to PDF on every push.**
+<br><br>
+
+<img src="assets/logo.svg" alt="CV logo" width="96">
+
+# CV
+
+**My resume, written in Typst and compiled to PDF on every push.**
 
 [![Build Resume](https://github.com/turki013/cv/actions/workflows/build.yml/badge.svg)](https://github.com/turki013/cv/actions)
-[![Latest Release](https://img.shields.io/github/v/release/turki013/cv?label=latest%20release&color=brightgreen)](https://github.com/turki013/cv/releases/latest)
-[![Typst](https://img.shields.io/badge/Typst-000000?logo=typst&logoColor=white)](https://typst.app)
-[![Last Commit](https://img.shields.io/github/last-commit/turki013/cv)](https://github.com/turki013/cv/commits/main)
+[![Latest Release](https://img.shields.io/github/v/release/turki013/cv?label=latest%20release&color=3DDC97)](https://github.com/turki013/cv/releases/latest)
+[![Typst](https://img.shields.io/badge/Typst-239DAD?logo=typst&logoColor=white)](https://typst.app)
+[![Last Commit](https://img.shields.io/github/last-commit/turki013/cv?color=14213D)](https://github.com/turki013/cv/commits/main)
+
+### [📥 Download the latest resume](https://github.com/turki013/cv/releases/latest)
+
+[About](#-about) • [How it works](#-how-it-works) • [Run locally](#-run-locally) • [Structure](#-structure)
 
 </div>
 
------
+---
 
 ## 📌 About
 
-This repository holds the source of my curriculum vitae, typeset with [Typst](https://typst.app) instead of LaTeX or a design tool — clean source, real version control, and no design software required.
+This repository holds the source of my curriculum vitae, typeset with [Typst](https://typst.app) instead of LaTeX or a design tool: clean source, real version control, and no design software required.
 
-A GitHub Actions workflow compiles `resume.typ` into a PDF on every push and publishes it as a [release](../../releases), so the latest version is always available with one click — no manual exports.
+| | |
+|---|---|
+| 📝 **Plain-text source** | Every edit is a readable diff |
+| ⚙️ **Automated builds** | No manual exports |
+| 📦 **Versioned releases** | The newest PDF is one click away |
 
-## 🛠 Built With
+## ⚙️ How it works
 
-|Tool                      |Purpose                                       |
-|--------------------------|----------------------------------------------|
-|[Typst](https://typst.app)|Typesetting the resume                        |
-|GitHub Actions            |CI — compiles + releases the PDF automatically|
+```mermaid
+flowchart LR
+    A[✏️ Edit resume.typ] --> B[⬆️ Push to main]
+    B --> C[🤖 GitHub Actions]
+    C --> D[📄 resume.pdf]
+    D --> E[🚀 Latest Release]
+```
 
-## 🚀 Usage
+## 🚀 Run locally
 
-### Compile locally
+[Install Typst](https://github.com/typst/typst#installation), then:
 
 ```bash
-# 1. Install Typst
-# https://github.com/typst/typst#installation
-
-# 2. Clone the repo
 git clone https://github.com/turki013/cv.git
 cd cv
-
-# 3. Compile
 typst compile resume.typ
 ```
 
-### Automatic builds
+To rebuild automatically while you edit:
 
-Every push to `main`:
-
-1. Triggers the CI workflow (`.github/workflows/`)
-1. Compiles `resume.typ` → `resume.pdf`
-1. Publishes it to [Releases](../../releases) as the new **Latest**
-
-## 📥 Download
-
-Always get the newest version here → [**Latest Release**](../../releases/latest)
+```bash
+typst watch resume.typ
+```
 
 ## 📂 Structure
 
 ```
 .
-├── .github/workflows/   # CI: build + release automation
+├── .github/workflows/   # CI: build and release
+├── assets/              # Logo and banner
 ├── resume.typ           # Typst source
 └── README.md
 ```
 
-
-
------
+---
 
 <div align="center">
 <sub>Built with Typst • Automated with GitHub Actions</sub>
